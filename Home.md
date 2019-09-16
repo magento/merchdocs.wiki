@@ -1,4 +1,3 @@
-_**Coming September 11!!**_
 
 Welcome to the Magento Documentation repository for MerchDocs! It contains markdown content, images, and files for building the Magento 2.3.x User Guides.
 
