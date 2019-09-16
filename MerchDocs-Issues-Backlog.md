@@ -1,25 +1,23 @@
-The [DevDocs Backlog](https://github.com/magento/merchdocs/projects/1) is a project for grooming and tracking issues. Project automation adds `progress` labels.
+The [MerchDocs Backlog](https://github.com/magento/merchdocs/projects/4) is a project for grooming and tracking issues. Project automation adds `progress` labels.
 
 The dashboard provides issue support for:
 * Maintainers and Contributors who are looking for Issues ready and available for development/PR
 * Magento Documentation and Maintainers to groom new issues
 
-[[/images/backlog.png]]
-
 ## Dashboard Columns and Issue Logic
 
-The [MerchDocs Backlog](https://github.com/magento/merchdocs/projects/1) has several columns. Each column has specific automation logic based on Issue conditions such as labels, assignee, etc. As issues are entered and worked, a non-human user(or bot) moves Issue Cards on the board through the columns.
+The [MerchDocs Backlog](https://github.com/magento/merchdocs/projects/4) has several columns. Each column has specific automation logic based on Issue conditions such as labels, assignee, etc. As issues are entered and worked, a non-human user(or bot) moves Issue Cards on the board through the columns.
 Each column has specific logic to determine where issues go.
 
 Review the following to best understand how to work on Issues.
 
 ### Ready for Grooming
 
-All new, submitted Issues will be automatically added to this column. Magento Documentation and Maintainers review and update these tickets to make them ready for development.
+All new, submitted Issues will be automatically added to this column. Magento Documentation team members review and update these tickets to make them ready for development.
 
 ### Ready for Development
 
-Magento Documentation and Maintainers move tickets from Ready for Grooming to this column. All issues receive the label `Progress: ready for development`. 
+Magento Documentation team members move tickets from Ready for Grooming to this column. All issues receive the label `Progress: ready for development`. 
 
 All issues in this column are available and free to claim and work. Review the issues and feel free to assignee it to you, and start working on it. When claimed, the issue moves to the Dev in Progress column.
 
