@@ -137,7 +137,7 @@ After submitting your PR, you can find it in the [MerchDocs Pull Requests](https
 
 ## PR process
 
-Your PR undergoes reviews and testing by Maintainers and the Magento Documentation team before merging. 
+Your PR undergoes reviews and testing by the Magento Documentation team before merging. 
 
 [[/images/pr-process.png]]
 
@@ -145,7 +145,7 @@ Your PR undergoes reviews and testing by Maintainers and the Magento Documentati
 
 What happens to your PR:
 
-1. Magento Documentation and Maintainers review  PR content including edits and additions, grammar, formats, images, etc.
+1. Magento Documentation team members review PR content including edits and additions, grammar, formats, images, etc.
 1. Reviewers either request additional changes or approve the PR. If additional changes are needed, finish those for an additional review.
 1. After the PR is approved it is tested (verifying links, images, etc). When complete, we merge the PR.
 
@@ -154,7 +154,7 @@ The Magento Admin User Guide updates with your merged changes on an automated sc
 ## Tips for PRs
  
 - Familiarize yourself with the organization and conventions of our existing documentation before creating a pull request. Changes that are consistent with our style and conventions have a higher acceptance rate.
-- If you need to update the site navigation, ask for help in Slack ([#devdocs](https://magentocommeng.slack.com/messages/CAN932A3H)).
+- If you need to update the site navigation, ask for help in Slack ([#merchdocs](https://magentocommeng.slack.com/messages/CJP33CEKY)).
 - Review your work for basic typos, formatting errors, or ambiguous sentences before opening a pull request.
 - Revise pull requests according to review feedback. We will close pull requests that require an inordinate amount of time to review and process (especially for minor changes) if you fail to make revisions according to review feedback.
-- Do not directly contact Magento Documentation team members or Maintainers on Slack to review your pull request unless it has been open for more than five days. We have a process and queue for pull requests that everyone must follow.
+- Do not directly contact Magento Documentation team members on Slack to review your pull request unless it has been open for more than five days. We have a process and queue for pull requests that everyone must follow.
