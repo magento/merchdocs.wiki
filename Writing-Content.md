@@ -144,18 +144,28 @@ Simple tables can help format content. For example, lists of attributes with des
 
 ### Links
 
-Adding links to content outside of documentation: `[GitHub](http://github.com)`
-
-Adding links to pages within the user guide: 
+Adding links to content outside of documentation such as an external website: 
 
 ```
-[Topic Name]({{ site.baseurl }}{%- link <folder>/<filename>.md -%})
+[text](web-address)
 ```
 
 For example:
 
 ```
-[Managing Inventory]({{ site.baseurl }}{%- link catalog/inventory-management.md -%})
+[GitHub](http://github.com)
+```
+
+Adding links to other pages or topics within the user guide: 
+
+```
+[Topic Name]({%- link <folder>/<filename>.md -%})
+```
+
+For example:
+
+```
+[Managing Inventory]({%- link catalog/inventory-management.md -%})
 ```
 
 ### Images
