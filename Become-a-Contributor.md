@@ -8,7 +8,31 @@ Magento Documentation coordinates with Magento Community Engineering teams and p
 
 We are thankful for all contributions, and we always recognize our most active members. Our aim is to find and recognize our top contributors according to points awarded during a given time period (monthly/quarterly/yearly). Contributors can earn points in numerous ways with a focus on pull requests (PR) to the backlog and special projects.
 
+## Contribution guidelines
 
+The following guidelines may answer most of your questions and help you get started:
+
+- Write content using Markdown. See the [Templates section](https://github.com/magento/merchdocs/wiki/Writing-Content#templates) for examples.
+
+- Review [existing pull requests](https://github.com/magento/merchdocs/pulls) and issues to avoid duplicating work.
+
+- Familiarize yourself with the organization and conventions of our existing documentation before creating a pull request. Changes that are consistent with our style and conventions have a higher acceptance rate.
+
+- Combine multiple small changes (such as minor editorial and technical changes) into a single pull request. This helps us efficiently and effectively facilitate your contribution.
+
+- For large contributions, or changes that include multiple files, open an issue and discuss it with us first. This helps prevent duplicate or unnecessary work.
+
+- Do not make global find-and-replace changes without first creating an issue and discussing it with us. Global changes can have unintended consequences.
+
+- If you need to update the site navigation, ask for help in Slack (#merchdocs).
+
+- Ensure that you update the correct version(s) of documentation (v2.3). If you are not sure about the directory where the content belongs, just do your best. We can help re-locate it (if necessary) during the review process.
+
+- Review your work for basic typos, formatting errors, or ambiguous sentences before opening a pull request.
+
+- Revise pull requests according to review feedback. We will close pull requests that require an inordinate amount of time to review and process (especially for minor changes) if you fail to make revisions according to review feedback.
+
+- Do not directly contact Doc team members on Slack to review your pull request unless it has been open for more than five days. We have a process and queue for pull requests that everyone must follow.
 
 ## Start your contribution journey
 
