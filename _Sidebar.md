@@ -1,6 +1,6 @@
 ### Contribution Guide
 
-* [Getting Started](https://github.com/magento/merchdocs/wiki/Getting-Started)
+* [Become a Contributor](https://github.com/magento/merchdocs/wiki/Become-a-Contributor)
 * [Writing Content](https://github.com/magento/merchdocs/wiki/Writing-Content)
 * [Branches to PRs](https://github.com/magento/merchdocs/wiki/Branches-to-PRs)
 * [MerchDocs Backlog](https://github.com/magento/merchdocs/wiki/MerchDocs-Issues-Backlog)
