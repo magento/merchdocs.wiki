@@ -12,6 +12,8 @@ We are thankful for all contributions, and we always recognize our most active m
 
 The following guidelines may answer most of your questions and help you get started:
 
+- We can only accept original contributions. Do not submit content from other sources.
+
 - Write content using Markdown. See the [Templates section](https://github.com/magento/merchdocs/wiki/Writing-Content#templates) for examples.
 
 - Review [existing pull requests](https://github.com/magento/merchdocs/pulls) and issues to avoid duplicating work.
@@ -25,8 +27,6 @@ The following guidelines may answer most of your questions and help you get star
 - Do not make global find-and-replace changes without first creating an issue and discussing it with us. Global changes can have unintended consequences.
 
 - If you need to update the site navigation, ask for help in Slack (#merchdocs).
-
-- Ensure that you update the correct version(s) of documentation (v2.3). If you are not sure about the directory where the content belongs, just do your best. We can help re-locate it (if necessary) during the review process.
 
 - Review your work for basic typos, formatting errors, or ambiguous sentences before opening a pull request.
 
