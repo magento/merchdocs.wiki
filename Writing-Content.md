@@ -43,7 +43,7 @@ If you have experience with text editors or have a local developer environment, 
 1. Push your branch to your fork to save work.
 1. When ready, create a PR to contribute your code to Magento!
 
-[[/images/cla.png]] For your very first PR, you will be asked to sign the [Magento Contributor Agreement](https://magento.com/content/magento-contributor-agreement).
+For your very first PR, you will be asked to sign the [Adobe Contributor Agreement](https://opensource.adobe.com/cla.html).
 
 ### Text editors and IDEs
 
