@@ -128,10 +128,10 @@ A Pull Request (PR) creates a manifest list of files you added or edited. We rev
 
 6. Click **Create pull request** again to submit the PR. That’s it!
 
-[[/images/contributor-sm.png]] **For first time contributors only:** After the PR is created, you should see two comments to complete:
+**For first time contributors only:** After the PR is created, you should see two comments to complete:
 
-- Fill out and digitally sign the CLA license. This is required for merging PRs to Magento.
-- Accept the invite to the Magento organization. After accepting the invitation, you can assign claim issues (including the one associated to your PR)!
+- Fill out and digitally sign the [Adobe Contributor Agreement](https://opensource.adobe.com/cla.html). This is required for merging PRs to Magento open source repositories.
+- Accept the invite to the Magento organization. After accepting the invitation, you can assign/claim issues (including the one associated to your PR)!
 
 After submitting your PR, you can find it in the [MerchDocs Pull Requests](https://github.com/magento/merchdocs/pulls) or the PRs for your special project.
 
