@@ -139,7 +139,7 @@ After submitting your PR, you can find it in the [MerchDocs Pull Requests](https
 
 Your PR undergoes reviews and testing by the Magento Documentation team before merging. 
 
-[[/images/pr-process.png]]
+[[/images/pr-merchdocs.svg]]
 
 [[/images/info.png]] Please keep watching for feedback on your PR! Reviewers may respond asking for changes.
 
