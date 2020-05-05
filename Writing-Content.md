@@ -204,4 +204,4 @@ Note content
 
 ### Template
 
-For additional formats and options, you can reference this basic template: [**General topic template**](https://github.com/magento/devdocs/blob/master/guides/v2.3/contributor-guide/templates/basic_template.md)
+For additional formats and options, you can reference this basic template: [**General topic template**](https://github.com/magento/merchdocs/blob/master/.github/TOPIC_TEMPLATE.md)
