@@ -23,8 +23,9 @@ If you are new to contribution and not used to working in a text editor, you can
     [[/images/fork-edit.png]]
 
 1. Add, edit, and update content in the file. 
-1. When done, scroll down and enter a [meaningful commit message](https://github.com/magento/merchdocs/wiki/Branches-to-PRs#commit-messages). Click **Create a new branch...** and enter a name for the branch.
-1. Click **Propose file change**.
+1. When the changes are complete, scroll down and enter a [meaningful commit message](https://github.com/magento/merchdocs/wiki/Branches-to-PRs#commit-messages). 
+1. Select **Create a new branch...** and enter a name for the branch.
+1. Click **Commit file change**.
 
     [[/images/fork-branch.png]]
 
@@ -203,6 +204,4 @@ Note content
 
 ### Template
 
-For additional formats and options, see these templates:
-
-- **General topic template** - [Markdown](https://github.com/magento/devdocs/blob/master/guides/v2.3/contributor-guide/templates/basic_template.md) | [HTML](https://devdocs.magento.com/guides/v2.3/contributor-guide/templates/basic_template.html): This is a template for writing any topic with example formats and styles.
+For additional formats and options, you can reference this basic template: [**General topic template**](https://github.com/magento/devdocs/blob/master/guides/v2.3/contributor-guide/templates/basic_template.md)
