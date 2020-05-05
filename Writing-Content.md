@@ -1,4 +1,4 @@
-You have a few options for writing and submitting content to MerchDocs:
+You have a two basic options for writing and submitting content to MerchDocs:
 
 - [Write in Github](#write-in-github): Fast and easy edits through the GitHub website. Write, commit, and branch all through a single page!
 - [Write like a Developer](#write-like-a-developer): Clone and write using an editor on your local computer.
@@ -84,6 +84,12 @@ The following sections provide simple formats for content. For additional format
 For an example of documentation using multiple Markdown formats, see the following: Managing Sources in [HTML](https://docs.magento.com/m2/ce/user_guide/catalog/inventory-sources.html) and [source code](https://github.com/magento/merchdocs/master/src/catalog/inventory-sources.md).
 
 [[/images/markdown-example.png]]
+
+### Create a new page
+
+Our content files are organized within a series of folders (directories) that group them by subject area. Before you create a new content file, you should figure out where in belongs in the file structure. The easiest way to do that is to review the User Guide site and decide where it best fits within the existing content organization. When you find that spot, you can look at a neighboring page to determine where that source file is located and create your new markdown file in the same directory.
+
+Each major section of the guide is defined by a .yml file located in the src/_data directory. These files are used to define the structure and navigation, where each one maps to ta section of the guide as you see it displayed in the left navigation. If you would rather not work with these files to add your page to the structure, just request assistance in your PR and one of our Doc Team members will help you out and add the correct navigation link for your page.
 
 ### Front matter
 
