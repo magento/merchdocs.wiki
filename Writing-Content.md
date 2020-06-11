@@ -212,4 +212,4 @@ Note content
 
 ### Template
 
-For additional formats and options, you can reference this basic template: [**General topic template**](https://github.com/magento/merchdocs/blob/master/.github/TOPIC_TEMPLATE.md)
+For additional formats and options, you can reference this basic template: [**General topic template**](https://github.com/magento/merchdocs/blob/master/.github/TOPIC_TEMPLATE)
