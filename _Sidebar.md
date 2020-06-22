@@ -7,8 +7,8 @@
 ***
 ### Documentation
 
-* [Magento Open Source User Guide](https://docs.magento.com/m2/ce/user_guide)
-* [Magento Commerce User Guide](https://docs.magento.com/m2/ee/user_guide)
-* [Magento Commerce for B2B User Guide](https://docs.magento.com/m2/b2b/user_guide)
-* [DevDocs](https://devdocs.magento.com)
+* [Magento 2.3 User Guide](https://docs.magento.com/user-guide/)
+* [Magento DevDocs](https://devdocs.magento.com)
+* [Magento Order Management System](https://omsdocs.magento.com/en/)
+* [Magento Business Intelligence User Guide](https://docs.magento.com/mbi/)
 * [Technical Resources](https://magento.com/technical-resources)
