@@ -91,7 +91,7 @@ There are two basic things to do when you want to add a new page. The first is t
 
 Our content files are organized within a series of folders (directories) that group them by subject area. Before you create a new content file, you should figure out where in belongs in the file structure. The easiest way to do that is to review the User Guide site and decide where it best fits within the existing content organization. When you find that spot, you can look at a neighboring page to determine where that source file is located and create your new markdown file in the same directory.
 
-Each major section of the guide is defined by a .yml file located in the src/_data directory. These files are used to define the structure and navigation, where each one maps to ta section of the guide as you see it displayed in the left navigation. If you would rather not work with these files to add your page to the structure, just request assistance in your PR and one of our Doc Team members will help you out and add the correct navigation link for your page.
+Each major section of the guide is defined by a .yml file located in the src/_data directory. These files are used to define the structure and navigation, where each one maps to a section of the guide as you see it displayed in the left navigation. If you would rather not work with these files to add your page to the structure, just request assistance in your PR and one of our Doc Team members will help you out and add the correct navigation link for your page.
 
 ### Front matter
 
@@ -142,7 +142,7 @@ Numbered lists add numbers to a set of instructions or steps. Start every line w
 
 ### Tables
 
-Simple tables can help format content. For example, lists of attributes with descriptions. Adding the style below the table helps with formatting.
+Simple tables can help format content. For example, lists of attributes with descriptions. Adding the style below the table helps with formatting column widths.
 
 ```
 | Attribute | Description |
@@ -192,7 +192,7 @@ The code for displaying images is:
 _Caption_
 ```
 
-The `{: .zoom}` option is used for large images. A scaled down image displays. Readers can click the image to open the full size. The caption displays under the image with emphasis.
+The `{: .zoom}` option is used for large images to display a scaled down image. Readers can click the image to open the full size. The caption displays under the image with emphasis.
 
 For example: 
 
@@ -203,7 +203,7 @@ _Import Settings_
 
 ### Notes
 
-To highlight content in an info box, use an info note. It adds a blue box and an info icon. Change `info` to `tip` or `warning` for those formats.
+To highlight content in an information or "note" box, use a standard info note. It adds a blue box and an info icon. Change `info` to `tip` or `warning` for those formats.
 
 ```
 {:.bs-callout-info}
