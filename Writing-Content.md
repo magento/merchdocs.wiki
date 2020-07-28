@@ -8,13 +8,21 @@ We also provide guides to help you write:
 - [Writing guidelines](#writing-guidelines): Tips and guides to writing for merchant docs.
 - [Writing styles and markdown](#writing-styles-and-markdown): Quick and easy guide for using markdown code.
 
+## User Guide versions
+
+Our merchdocs repository currently support two user guide versions: 2.4 (current) and 2.3
+
+Our default (master) branch is used to publish the most current guide (2.4). If you need to make changes to our 2.3 guide, you must work from the 2.3-production branch.
+
 ## Write in GitHub
 
 If you are new to contribution and not used to working in a text editor, you can contribute directly in GitHub!
 
 [[/images/fork-github.png]]
 
-1. In your GitHub MerchDocs fork, locate a documentation file you want to edit. You can search in **Find file**, or browse to a file in the `src` folder. All content is located here.
+1. In your GitHub MerchDocs fork, locate a documentation file you want to edit. 
+
+   You can search in **Find file**, or browse to a file in the `src` folder. All content is located here.
 
     [[/images/fork-src.png]]
 
@@ -22,9 +30,12 @@ If you are new to contribution and not used to working in a text editor, you can
 
     [[/images/fork-edit.png]]
 
-1. Add, edit, and update content in the file. 
-1. When the changes are complete, scroll down and enter a [meaningful commit message](https://github.com/magento/merchdocs/wiki/Branches-to-PRs#commit-messages). 
+1. Add, edit, and update content in the file.
+
+1. When the changes are complete, scroll down and enter a [meaningful commit message](https://github.com/magento/merchdocs/wiki/Branches-to-PRs#commit-messages).
+
 1. Select **Create a new branch...** and enter a name for the branch.
+
 1. Click **Commit file change**.
 
     [[/images/fork-branch.png]]
@@ -37,11 +48,20 @@ If you have experience with text editors or have a local developer environment, 
 
 [[/images/merchdoc-pr.png]]
 
-1. Clone the repo to your local computer.
-1. Create a new branch on your fork. Use a name that best describes the work, or references a GitHub issue number.
-1. Write content in the .md source files. 
+1. Clone the forked repo to your local computer.
+
+1. Create a new branch.
+
+   For changes to our 2.4 guide, branch from master. For change to our 2.3 guide, branch from 2.3-production.
+
+   Use a name that best describes the work, or references a GitHub issue number.
+
+1. Write content in the .md source files.
+
 1. Commit updates to the branch with meaningful commit messages.
+
 1. Push your branch to your fork to save work.
+
 1. When ready, create a PR to contribute your code to Magento!
 
 For your very first PR, you will be asked to sign the [Adobe Contributor Agreement](https://opensource.adobe.com/cla.html).
