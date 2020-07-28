@@ -32,7 +32,7 @@ In GitHub Desktop, click **Open in Desktop**. The clone options open in the appl
 
 ## Create branch
 
-### 2.4 updates - `master`
+### 2.4 updates - start from `master`
 
 To create a branch in Git from master, in a terminal enter the following command:
 
@@ -44,7 +44,7 @@ In GitHub Desktop, click **Current Branch** then **New Branch**. Enter a name. Y
 
 [[/images/desktop-branch.png]]
 
-### 2.3 updates - `2.3-production`
+### 2.3 updates - start from `2.3-production`
 
 First, you must checkout the 2.3-production branch. In a terminal, enter the following command:
 
