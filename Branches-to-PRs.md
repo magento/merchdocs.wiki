@@ -32,6 +32,8 @@ In GitHub Desktop, click **Open in Desktop**. The clone options open in the appl
 
 ## Create branch
 
+### 2.4 updates - `master`
+
 To create a branch in Git from master, in a terminal enter the following command:
 
 ```
@@ -41,6 +43,22 @@ git checkout -b <branchname>"
 In GitHub Desktop, click **Current Branch** then **New Branch**. Enter a name. You are automatically on that branch to start working.
 
 [[/images/desktop-branch.png]]
+
+### 2.3 updates - `2.3-production`
+
+First, you must checkout the 2.3-production branch. In a terminal, enter the following command:
+
+```
+git checkout 2.3-production
+```
+
+To create a branch in Git from the production branch, enter the following command:
+
+```
+git checkout -b "<your-branchname>"
+```
+
+In GitHub Desktop, use the branch switcher to checkout the 2.3-production branch, click **Current Branch**, and then click **New Branch**. Enter a name. You are automatically on that branch to start working.
 
 ## Commit changes 
 
@@ -112,12 +130,17 @@ In GitHub Desktop, select the option to push.
 A Pull Request (PR) creates a manifest list of files you added or edited. We review this collection of files towards merging it to update documentation.
 
 1. Open your forked repository in GitHub.
+
 2. Click **Pull requests** on the right, and then click **New pull request**.
 
      [[/images/pr.png]]
 
-3. Select the master branch for the base.
+3. Select the master (2.4) or 2.3-production (2.3) branch for the base.
+
+   You should use the branch from which you created the branch for your work.
+
 4. Click **Create pull request**.
+
 5. Enter a PR name and fill out the PR form. Here are some tips!
 
      [[/images/info.png]] **Important:** We will close your pull request if you do not complete the template.
