@@ -12,7 +12,7 @@ We also provide guides to help you write:
 
 Our merchdocs repository currently supports two user guide versions: 2.4 (current) and 2.3
 
-Our default (master) branch is used to publish the most current guide (2.4). If you need to make changes to our 2.3 guide, you must work from the 2.3-production branch.
+Our default (master) branch is used to publish the most current guide (2.4). If you need to make changes to our 2.3 guide, you must branch from the 2.3-production branch and submit your PR there.
 
 ## Write in GitHub
 
