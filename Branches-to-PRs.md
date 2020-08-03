@@ -57,9 +57,11 @@ To create a branch in Git from the production branch, enter the following comman
 git checkout -b "<your-branchname>"
 ```
 
-In GitHub Desktop, use the branch switcher to checkout the 2.3-production branch, click **Current Branch**, and then click **New Branch**. Enter a name. You are automatically on that branch to start working.
+In GitHub Desktop, use the branch switcher to checkout the 2.3-production branch, click **Current Branch**, and then click **New Branch**. 
 
 [[/images/desktop-branch.png]]
+
+Enter a name. You are automatically on that branch to start working.
 
 ## Commit changes 
 
