@@ -7,7 +7,8 @@
 ***
 ### Documentation
 
-* [Magento 2.3 User Guide](https://docs.magento.com/user-guide/)
+* [Magento 2.4 User Guide](https://docs.magento.com/user-guide/)
+* [Magento 2.3 User Guide](https://docs.magento.com/user-guide/v2.3/)
 * [Magento DevDocs](https://devdocs.magento.com)
 * [Magento Order Management System](https://omsdocs.magento.com/en/)
 * [Magento Business Intelligence User Guide](https://docs.magento.com/mbi/)
