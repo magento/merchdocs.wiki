@@ -42,7 +42,6 @@ git checkout -b <branchname>"
 
 In GitHub Desktop, click **Current Branch** then **New Branch**. Enter a name. You are automatically on that branch to start working.
 
-[[/images/desktop-branch.png]]
 
 ### 2.3 updates - start from `2.3-production`
 
@@ -59,6 +58,8 @@ git checkout -b "<your-branchname>"
 ```
 
 In GitHub Desktop, use the branch switcher to checkout the 2.3-production branch, click **Current Branch**, and then click **New Branch**. Enter a name. You are automatically on that branch to start working.
+
+[[/images/desktop-branch.png]]
 
 ## Commit changes 
 
