@@ -37,7 +37,7 @@ In GitHub Desktop, click **Open in Desktop**. The clone options open in the appl
 To create a branch in Git from master, in a terminal enter the following command:
 
 ```
-git checkout -b <branchname>"
+git checkout -b <branchname>
 ```
 
 In GitHub Desktop, click **Current Branch** then **New Branch**. Enter a name. You are automatically on that branch to start working.
@@ -54,7 +54,7 @@ git checkout 2.3-production
 To create a branch in Git from the production branch, enter the following command:
 
 ```
-git checkout -b "<your-branchname>"
+git checkout -b <your-branchname>
 ```
 
 In GitHub Desktop, use the branch switcher to checkout the 2.3-production branch, click **Current Branch**, and then click **New Branch**. 
