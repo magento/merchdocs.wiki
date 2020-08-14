@@ -8,6 +8,7 @@
 ***
 ### Projects
 * [MerchDocs Backlog](https://github.com/magento/merchdocs/wiki/MerchDocs-Issues-Backlog)
+* [Pull Request Progress] (https://github.com/magento/merchdocs/projects/5)
 ***
 ### Documentation
 
