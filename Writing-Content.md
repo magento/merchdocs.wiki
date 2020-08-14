@@ -101,7 +101,7 @@ Add markdown extensions and plugins to help with formatting and previews as you 
 
 The following sections provide simple formats for content. For additional formats, see markdown guides like [Markdown Guide](https://www.markdownguide.org/). 
 
-For an example of documentation using multiple Markdown formats, see the following: Managing Sources in [HTML](https://docs.magento.com/m2/ce/user_guide/catalog/inventory-sources.html) and [source code](https://github.com/magento/merchdocs/master/src/catalog/inventory-sources.md).
+For an example of documentation using multiple Markdown formats, see the following: Managing Sources in [HTML](https://docs.magento.com/user-guide/catalog/inventory-sources.html) and [source code](https://github.com/magento/merchdocs/master/src/catalog/inventory-sources.md).
 
 [[/images/markdown-example.png]]
 
@@ -154,10 +154,24 @@ We recommend using a dash (`-`) for each line in a bulleted list. Lists also sup
 
 Numbered lists add numbers to a set of instructions or steps. Start every line with `1.`. When building the documentation, the instructions automatically number for you.
 
+For procedures that require supporting information for steps, such as screens or descriptions of the available option, make sure that you nest the supplemental information under the numbered item. As a general rule, the numbered item should be a single-sentence, simple directive. Then you can nest the information that is required for the reader to successfully complete that directive. Use three spaces to indent the supporting elements. 
+
+For example:
+
 ```
-1. Run composer update locally.
-1. Add and commit these updated files to your Cloud Git repository.
-1. Push the changes to your Cloud Integration environment.
+1. In the _Scheduled Changes_ box at the top of the page, click **Preview**.
+
+   The Preview opens a new browser tab and shows how the product will appear during the scheduled campaign.
+
+   ![]({% link images/images-ee/content-staging-product-scheduled-update-preview.png %}){: .zoom}
+   _Promotion - preview scheduled Cchange_
+
+1. In the upper-left corner of the Preview window, click **Calendar**.
+
+   The calendar detail shows other campaigns that are scheduled for the same day. Each record in the list is a separate campaign.
+
+   ![]({% link images/images-ee/content-staging-product-preview-calendar.png %}){: .zoom}
+   _List of Campaigns Scheduled for a Specific Date_
 ```
 
 ### Tables
@@ -188,20 +202,20 @@ For example:
 Adding links to other pages or topics within the user guide: 
 
 ```
-[Topic Name]({%- link <folder>/<filename>.md -%})
+[Topic Name]({% link <folder>/<filename>.md -%})
 ```
 
 For example:
 
 ```
-[Managing Inventory]({%- link catalog/inventory-management.md -%})
+[Managing Inventory]({% link catalog/inventory-management.md -%})
 ```
 
 ### Images
 
 We recommend saving all images in PNG format. Images are typically saved in the src/images location in one of the following folders:
 
-- `images` holds Open Source images
+- `images` holds Open Source/all editions images
 - `images-b2b` holds B2B images
 - `images-ee` holds Commerce images
 
