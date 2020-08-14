@@ -1,19 +1,19 @@
 The [MerchDocs Backlog](https://github.com/magento/merchdocs/projects/4) is a project for grooming and tracking issues. Project automation adds `progress` labels.
 
 The dashboard provides issue support for:
-* Maintainers and Contributors who are looking for Issues ready and available for development/PR
-* Magento Documentation and Maintainers to groom new issues
+* Contributors who are looking for issues that are ready and available for development/PR
+* Magento Documentation team members to groom new issues
 
-## Dashboard Columns and Issue Logic
+## Dashboard columns and issue logic
 
-The [MerchDocs Backlog](https://github.com/magento/merchdocs/projects/4) has several columns. Each column has specific automation logic based on Issue conditions such as labels, assignee, etc. As issues are entered and worked, a non-human user(or bot) moves Issue Cards on the board through the columns.
+The MerchDocs Backlog project has several columns. Each column has specific automation logic based on issue conditions, such as labels, assignee, etc. As issues are entered and worked, a non-human user (or bot) moves issue cards on the board through the columns.
 Each column has specific logic to determine where issues go.
 
-Review the following to best understand how to work on Issues.
+Review the following to best understand how to work on issues.
 
 ### Ready for Grooming
 
-All new, submitted Issues will be automatically added to this column. Magento Documentation team members review and update these tickets to make them ready for development.
+All new, submitted issues are automatically added to this column. Magento Documentation team members review and update these tickets to make them ready for development.
 
 ### Ready for Development
 
@@ -23,13 +23,13 @@ All issues in this column are available and free to claim and work. Review the i
 
 ### Good First Issue
 
-This column contains Issues that are great for beginners new to Magento or contributing. All issues are open, unclaimed, and have `good first issue` label. If you have any questions, join us in [#merchdocs](https://magentocommeng.slack.com/messages/CAN932A3H) Slack channels (or [self join](http://tinyurl.com/engcom-slack)).
+This column contains issues that are great for beginners new to Magento docs or contributing. All issues are open, unclaimed, and have `good first issue` label. If you have any questions, join us in [#beginners](https://magentocommeng.slack.com/messages/CH8BGFX9D) and [#merchdocs](https://magentocommeng.slack.com/archives/CJP33CEKY) Slack channels (or [self join](http://tinyurl.com/engcom-slack)).
 
 Review the issues and feel free to assignee it to you, and start working on it. When claimed, the issue moves to the Dev in Progress column.
 
 ### Dev in Progress
 
-When an issue is claimed or assigned, the issue moves to this column. This means the Issue is being worked actively. These issues have a `Progress: dev in progress` label.
+When an issue is claimed or assigned, the issue moves to this column. This means the issue is being worked actively. These issues have a `Progress: dev in progress` label.
 
 ### Pull Request in Progress
 
@@ -47,4 +47,4 @@ Issues may include a number of labels to track their review and progress, as wel
 For more information on labels used, you may want to review:
 
 * [GitHub Issues Processing Workflow](https://github.com/magento/magento2/wiki/GitHub-Issues-Processing-Workflow)
-
+* 
