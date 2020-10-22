@@ -151,7 +151,9 @@ A pull request (PR) creates a manifest list of files you added or edited. We rev
     -  If your PR is a solution to an existing issue include any related GitHub Issue(s) links.
     -  Describe the content you added or changed.
     -  Include URLs to existing Magento Admin User Guide pages you are updating.
-    -  If your PR is considered a new topic, a major update, or technical revisions/addition, add a `whatsnew` to your PR. At the bottom of the PR, add the text `whatsnew` immediately followed by a sentence explaining your change and a link to the affected topic. Often, the information you add to the `whatsnew` is the same description you add in the PR, with the addition of a docs topic link--You can simply copy your PR description and add a link and more context to complete your `whatsnew` addition!
+    -  If your PR is considered a new topic, a major update, or technical revisions/addition, add a `whatsnew` to your PR. At the bottom of the PR, add the text `whatsnew` immediately followed by a sentence explaining your change and a link to the affected topic.
+
+       Often, the information you add to the `whatsnew` is the same description you add in the PR, with the addition of a docs topic link--You can simply copy your PR description and add a link and more context to complete your `whatsnew` addition!
 
        Example:
 
