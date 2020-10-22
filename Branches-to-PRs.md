@@ -130,17 +130,17 @@ In GitHub Desktop, select the option to push.
 
 ## Submit a pull request
 
-A Pull Request (PR) creates a manifest list of files you added or edited. We review this collection of files towards merging it to update documentation.
+A pull request (PR) creates a manifest list of files you added or edited. We review this collection of files and merge it to update documentation.
 
 1. Open your forked repository in GitHub.
 
-2. Click **Pull requests** on the right, and then click **New pull request**.
+2. Click **Pull requests** and then click **New pull request**.
 
      [[/images/pr.png]]
 
-3. Select the master (2.4) or 2.3-production (2.3) branch for the base.
+3. Select the `master` (2.4) or `2.3-production` (2.3) branch for the base.
 
-   You should use the branch from which you created the branch for your work.
+   The branch you select as your base should be the same one from which you created the branch that contains your work.
 
 4. Click **Create pull request**.
 
@@ -148,18 +148,28 @@ A Pull Request (PR) creates a manifest list of files you added or edited. We rev
 
      [[/images/info.png]] **Important:** We will close your pull request if you do not complete the template.
   
-    -  If working an issue, include any related GitHub Issue(s) links.
-    -  Describe content you added or changed. 
-    -  Include URLs to existing Magento Admin User Guide pages you are updating. 
+    -  If your PR is a solution to an existing issue include any related GitHub Issue(s) links.
+    -  Describe the content you added or changed.
+    -  Include URLs to existing Magento Admin User Guide pages you are updating.
+    -  If your PR is considered a new topic, a major update, or technical revisions/addition, add a `whatsnew` to your PR. At the bottom of the PR, add the text `whatsnew` immediately followed by a sentence explaining your change and a link to the affected topic. Often, the information you add to the `whatsnew` is the same description you add in the PR, with the addition of a docs topic link--You can simply copy your PR description and add a link and more context to complete your `whatsnew` addition!
+
+       Example:
+
+       ```
+       whatsnew
+       Updates across Page Builder topics to reflect [workspace](https://docs.magento.com/user-guide/cms/page-builder-workspace.html) changes for editing in full-screen mode only.
+       ```
+       
+       This is added to our [What's New page](https://docs.magento.com/user-guide/whats-new.html) to keep everyone up-to-date about documentation changes.
 
 6. Click **Create pull request** again to submit the PR. That’s it!
 
-**For first time contributors only:** After the PR is created, you should see two comments to complete:
+**For first-time contributors only:** After the PR is created, you should see two comments requesting you take actions:
 
 - Fill out and digitally sign the [Adobe Contributor Agreement](https://opensource.adobe.com/cla.html). This is required for merging PRs to Magento open source repositories.
 - Accept the invite to the Magento organization. After accepting the invitation, you can assign/claim issues (including the one associated to your PR)!
 
-After submitting your PR, you can find it in the [MerchDocs Pull Requests](https://github.com/magento/merchdocs/pulls) or the PRs for your special project.
+After submitting your PR, you can find it in the [MerchDocs Pull requests section](https://github.com/magento/merchdocs/pulls) or the PRs for your special project.
 
 ## PR process
 
@@ -167,7 +177,7 @@ Your PR undergoes reviews and testing by the Magento Documentation team before m
 
 [[/images/pr-merchdocs.svg]]
 
-[[/images/info.png]] Please keep watching for feedback on your PR! Reviewers may respond asking for changes.
+[[/images/info.png]] Watch your email or the PR in GitHub for feedback on your PR! Reviewers may respond asking for changes.
 
 What happens to your PR:
 
