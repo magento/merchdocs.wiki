@@ -5,6 +5,7 @@
 * [Branches to PRs](https://github.com/magento/merchdocs/wiki/Branches-to-PRs)
 * [Testing](https://github.com/magento/merchdocs/wiki/Testing)
 * [Troubleshooting](https://github.com/magento/merchdocs/wiki/Troubleshooting)
+* [VBE Tutorial](https://github.com/magento/merchdocs/wiki/VBE-Tutorial)
 ***
 ### Projects
 * [MerchDocs Backlog](https://github.com/magento/merchdocs/wiki/MerchDocs-Issues-Backlog)
