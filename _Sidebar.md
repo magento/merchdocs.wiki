@@ -1,10 +1,11 @@
 ### Contribution Guide
 
-* [Become a Contributor](https://github.com/magento/merchdocs/wiki/Become-a-Contributor)
-* [Writing Content](https://github.com/magento/merchdocs/wiki/Writing-Content)
-* [Branches to PRs](https://github.com/magento/merchdocs/wiki/Branches-to-PRs)
-* [Testing](https://github.com/magento/merchdocs/wiki/Testing)
-* [Troubleshooting](https://github.com/magento/merchdocs/wiki/Troubleshooting)
+* [Become a Contributor](Become-a-Contributor)
+* [Writing Content](Writing-Content)
+* [Branches to PRs](Branches-to-PRs)
+* [Testing](Testing)
+* [Troubleshooting](Troubleshooting)
+* [Contributor Tutorial](Contributor-Tutorial)
 ***
 ### Projects
 * [MerchDocs Backlog](https://github.com/magento/merchdocs/wiki/MerchDocs-Issues-Backlog)
