@@ -6,6 +6,7 @@
 * [Testing](Testing)
 * [Troubleshooting](Troubleshooting)
 * [Contributor Tutorial](Contributor-Tutorial)
+* [Variables](Variables)
 ***
 ### Projects
 * [MerchDocs Backlog](https://github.com/magento/merchdocs/wiki/MerchDocs-Issues-Backlog)
