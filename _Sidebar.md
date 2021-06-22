@@ -7,6 +7,7 @@
 * [Troubleshooting](Troubleshooting)
 * [Contributor Tutorial](Contributor-Tutorial)
 * [Variables](Variables)
+* [Topic Redirects](Topic-Redirects)
 ***
 ### Projects
 * [MerchDocs Backlog](https://github.com/magento/merchdocs/wiki/MerchDocs-Issues-Backlog)
@@ -14,9 +15,9 @@
 ***
 ### Documentation
 
-* [Magento 2.4 User Guide](https://docs.magento.com/user-guide/)
-* [Magento 2.3 User Guide](https://docs.magento.com/user-guide/v2.3/)
-* [Magento DevDocs](https://devdocs.magento.com)
-* [Magento Order Management System](https://omsdocs.magento.com/en/)
-* [Magento Business Intelligence User Guide](https://docs.magento.com/mbi/)
-* [Technical Resources](https://magento.com/technical-resources)
+* [Adobe Commerce 2.4 User Guide](https://docs.magento.com/user-guide/)
+* [Adobe Commerce 2.3 User Guide](https://docs.magento.com/user-guide/v2.3/)
+* [Commerce DevDocs](https://devdocs.magento.com)
+* [Order Management System for Adobe Commerce](https://omsdocs.magento.com/en/)
+* [Business Intelligence User Guide](https://docs.magento.com/mbi/)
+* [Resources on Adobe Experience League](https://experienceleague.adobe.com/docs/commerce.html)
